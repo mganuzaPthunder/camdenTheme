@@ -1,0 +1,19 @@
+<div class="navPages-mega" aria-hidden="true" tabindex="-1">
+    <div class="navPages-mega__inner">
+        <ul class="navPages-mega__columns">
+            {{#each children}}
+                <li class="navPages-mega__col">
+                    <a class="navPages-mega__title" href="{{url}}">{{name}}</a>
+
+                    {{#if children}}
+                        <ul class="navPages-mega__sub">
+                            {{#each children}}
+                                <li><a href="{{url}}">{{name}}</a></li>
+                            {{/each}}
+                        </ul>
+                    {{/if}}
+                </li>
+            {{/each}}
+        </ul>
+    </div>
+</div>

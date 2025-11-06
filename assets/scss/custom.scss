@@ -1,0 +1,211 @@
+#maintenance-notice { display: none; }
+/* HEADER CHANGES */
+header {
+	
+	background-color : #111629 !important;
+
+	.header-logo > a { width: 150px; }
+	.sku-add { display: none; }
+
+	.search-utils { 
+		display: flex;
+		justify-content:center;  
+
+		.search { 
+			.form-input {
+				background: #1b2041;
+			    padding: 25px;
+			    color: white;
+			    border-color: #ffffff0a;
+			}
+			.form-input:focus { outline-color: #fff !important;  }
+			.quickSearchResults { color: #333;  }
+			.modal-close { fill: #fff }
+		}
+	}
+	.countPill {
+		background: #161d2f;
+	    border: 1px solid #ffffff0a;
+	    color: #fff;
+	    line-height: 1.8;
+	}
+
+	.navPages-action { font-weight: normal !important; }
+	.navPages-item.navPages-item-page { display: none; }
+}
+/* CHECKOUT */
+.checkoutHeader-logo { height: 80px; }
+/* FOOTER */
+footer {
+
+}
+.below_footer--global {
+	background-color: #111629 !important;
+}
+div[data-content-region="below_footer"] { display: none; }
+
+.footer-info-wrapper { 
+	background: #111629;
+	padding-bottom: 5rem;
+	margin-top:0;
+	p { line-height: 28px; }
+}
+.below-footer { display: none; }
+
+/* BODY */
+body {
+    overflow: auto !important;
+    height: auto !important;
+	.main {
+		.button-wishlist { display: none; }
+	}
+}
+/* CATEGORY */
+.category {
+    .side-cart-enabled { width: 100%; }
+}
+/* navigation: */
+.pthunder-nav-wrapper {
+    width: 100%;
+    border: 2px solid #959595;
+    box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 5px;
+}
+.navPages-action { font-weight: normal !important; }
+
+.navPages-mega--columns {
+    column-count: 3;
+    column-gap: 3rem;
+    padding: 1.5rem 2rem;
+}
+
+.navPages-mega-column {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+}
+
+.navPages-subMenu {
+    margin-top: .5rem;
+}
+
+.navPages-mega {
+    display: none;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    padding: 2rem 3rem;
+    box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+}
+
+.navPages-item.is-open > .navPages-mega {
+    display: block;
+}
+
+.navPages-mega__columns {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 3rem;
+    row-gap: 2rem;
+}
+
+.navPages-mega__col {
+    flex: 1 1 220px; /* <- This balances columns automatically */
+    min-width: 200px;
+}
+
+.navPages-mega__title {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.navPages-mega__sub li {
+    margin: 0.25rem 0;
+}
+
+.navPages-mega__sub a {
+    color: #333;
+}
+
+.navPages-mega__sub a:hover {
+    text-decoration: underline;
+}
+
+.navPages-item--mega > .navPages-mega {
+    display: none;
+}
+
+.navPages-item--mega.is-open > .navPages-mega {
+    display: block;
+}
+
+@media (min-width: 801px) {
+    .navPages-mega .mega-columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+/* SIGN IN */
+.login {
+
+	.button--primary { background-color: #ed4234; }
+	.account-container {
+		max-width: unset;
+
+		.login-row {
+			&::before, &::after { display:none; }
+
+			justify-content: space-between;
+
+			form { 
+				background: none;
+				order: 1; 
+				flex-grow: unset;
+    			width: 48%; 
+    		}
+			.new-customer { 
+				order: 2;
+				flex-grow: unset;
+				width: 48%;  
+			}
+			.form-actions {
+				flex-flow: unset;
+    			justify-content: normal;
+
+    			.login-form__links {
+    				margin-left: 20px;
+    				margin-top: 7px;
+    				vertical-align: middle;
+    				margin-bottom: 0;
+    			}
+			}
+
+		}
+	}
+	.page-heading { display: none; }
+	.new-customer {
+		button { 
+			background: #111629;
+			border-color: #111629;
+		}
+		.panel-title { text-align: center; }
+		.panel-body { padding: 0 3.5rem; }
+		.new-customer-fact-list { margin-left: 3rem; }
+	}
+}
+
+@media (min-width: 1441px) {
+    .category .productCard--grid {
+        width: 33.33%;
+    }
+}
+@media (min-width: 801px) {
+    .footer-info-col--subscription,
+    .footer-info-col--small {
+        width: 25% !important;
+        flex-grow: 1 !important;
+    }
+}
